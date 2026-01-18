@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Napoli Pizza POS</value>
+  </data>
+  <data name="LanguageButton" xml:space="preserve">
+    <value>العربية</value>
+  </data>
+  <data name="PizzaCategory" xml:space="preserve">
+    <value>Pizza</value>
+  </data>
+  <data name="SidesCategory" xml:space="preserve">
+    <value>Sides</value>
+  </data>
+  <data name="DrinksCategory" xml:space="preserve">
+    <value>Drinks</value>
+  </data>
+  <data name="ItemHeader" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="QtyHeader" xml:space="preserve">
+    <value>Qty</value>
+  </data>
+  <data name="PriceHeader" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="TotalLabel" xml:space="preserve">
+    <value>Total:</value>
+  </data>
+  <data name="CheckoutButton" xml:space="preserve">
+    <value>Checkout</value>
+  </data>
+  <data name="CartEmptyMessage" xml:space="preserve">
+    <value>Cart is empty!</value>
+  </data>
+  <data name="PaymentPrompt" xml:space="preserve">
+    <value>Total: {0}\nProceed to payment?</value>
+  </data>
+  <data name="PaymentSuccess" xml:space="preserve">
+    <value>Payment successful! Order completed.</value>
+  </data>
+  <data name="InvoiceTitle" xml:space="preserve">
+    <value>Invoice</value>
+  </data>
+  <data name="CustomerNameLabel" xml:space="preserve">
+    <value>Customer Name:</value>
+  </data>
+  <data name="DateLabel" xml:space="preserve">
+    <value>Date:</value>
+  </data>
+  <data name="ItemsLabel" xml:space="preserve">
+    <value>Items:</value>
+  </data>
+  <data name="TotalAmountLabel" xml:space="preserve">
+    <value>Total Amount:</value>
+  </data>
+  <data name="PrintInvoiceButton" xml:space="preserve">
+    <value>Print Invoice</value>
+  </data>
+  <data name="Margherita" xml:space="preserve">
+    <value>Margherita</value>
+  </data>
+  <data name="Pepperoni" xml:space="preserve">
+    <value>Pepperoni</value>
+  </data>
+  <data name="Supreme" xml:space="preserve">
+    <value>Supreme</value>
+  </data>
+  <data name="Vegetarian" xml:space="preserve">
+    <value>Vegetarian</value>
+  </data>
+  <data name="Hawaiian" xml:space="preserve">
+    <value>Hawaiian</value>
+  </data>
+  <data name="MeatLovers" xml:space="preserve">
+    <value>Meat Lovers</value>
+  </data>
+  <data name="GarlicBread" xml:space="preserve">
+    <value>Garlic Bread</value>
+  </data>
+  <data name="ChickenWings" xml:space="preserve">
+    <value>Chicken Wings</value>
+  </data>
+  <data name="MozzarellaSticks" xml:space="preserve">
+    <value>Mozzarella Sticks</value>
+  </data>
+  <data name="CaesarSalad" xml:space="preserve">
+    <value>Caesar Salad</value>
+  </data>
+  <data name="FrenchFries" xml:space="preserve">
+    <value>French Fries</value>
+  </data>
+  <data name="OnionRings" xml:space="preserve">
+    <value>Onion Rings</value>
+  </data>
+  <data name="CocaCola" xml:space="preserve">
+    <value>Coca Cola</value>
+  </data>
+  <data name="Sprite" xml:space="preserve">
+    <value>Sprite</value>
+  </data>
+  <data name="Fanta" xml:space="preserve">
+    <value>Fanta</value>
+  </data>
+  <data name="IcedTea" xml:space="preserve">
+    <value>Iced Tea</value>
+  </data>
+  <data name="Coffee" xml:space="preserve">
+    <value>Coffee</value>
+  </data>
+  <data name="MineralWater" xml:space="preserve">
+    <value>Mineral Water</value>
+  </data>
+</root>

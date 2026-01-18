@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>نقطة بيع نابلي بيتزا</value>
+  </data>
+  <data name="LanguageButton" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="PizzaCategory" xml:space="preserve">
+    <value>بيتزا</value>
+  </data>
+  <data name="SidesCategory" xml:space="preserve">
+    <value>مقبلات</value>
+  </data>
+  <data name="DrinksCategory" xml:space="preserve">
+    <value>مشروبات</value>
+  </data>
+  <data name="ItemHeader" xml:space="preserve">
+    <value>الصنف</value>
+  </data>
+  <data name="QtyHeader" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="PriceHeader" xml:space="preserve">
+    <value>السعر</value>
+  </data>
+  <data name="TotalLabel" xml:space="preserve">
+    <value>المجموع:</value>
+  </data>
+  <data name="CheckoutButton" xml:space="preserve">
+    <value>الدفع</value>
+  </data>
+  <data name="CartEmptyMessage" xml:space="preserve">
+    <value>السلة فارغة!</value>
+  </data>
+  <data name="PaymentPrompt" xml:space="preserve">
+    <value>المجموع: {0}\nالمتابعة للدفع؟</value>
+  </data>
+  <data name="PaymentSuccess" xml:space="preserve">
+    <value>تم الدفع بنجاح! تم إكمال الطلب.</value>
+  </data>
+  <data name="InvoiceTitle" xml:space="preserve">
+    <value>الفاتورة</value>
+  </data>
+  <data name="CustomerNameLabel" xml:space="preserve">
+    <value>اسم العميل:</value>
+  </data>
+  <data name="DateLabel" xml:space="preserve">
+    <value>التاريخ:</value>
+  </data>
+  <data name="ItemsLabel" xml:space="preserve">
+    <value>الأصناف:</value>
+  </data>
+  <data name="TotalAmountLabel" xml:space="preserve">
+    <value>المبلغ الإجمالي:</value>
+  </data>
+  <data name="PrintInvoiceButton" xml:space="preserve">
+    <value>طباعة الفاتورة</value>
+  </data>
+  <data name="Margherita" xml:space="preserve">
+    <value>مارغريتا</value>
+  </data>
+  <data name="Pepperoni" xml:space="preserve">
+    <value>بيبروني</value>
+  </data>
+  <data name="Supreme" xml:space="preserve">
+    <value>سوبريم</value>
+  </data>
+  <data name="Vegetarian" xml:space="preserve">
+    <value>خضار</value>
+  </data>
+  <data name="Hawaiian" xml:space="preserve">
+    <value>هاواي</value>
+  </data>
+  <data name="MeatLovers" xml:space="preserve">
+    <value>عشاق اللحم</value>
+  </data>
+  <data name="GarlicBread" xml:space="preserve">
+    <value>خبز الثوم</value>
+  </data>
+  <data name="ChickenWings" xml:space="preserve">
+    <value>أجنحة الدجاج</value>
+  </data>
+  <data name="MozzarellaSticks" xml:space="preserve">
+    <value>عصي الموزاريلا</value>
+  </data>
+  <data name="CaesarSalad" xml:space="preserve">
+    <value>سلطة قيصر</value>
+  </data>
+  <data name="FrenchFries" xml:space="preserve">
+    <value>بطاطس مقلية</value>
+  </data>
+  <data name="OnionRings" xml:space="preserve">
+    <value>حلقات البصل</value>
+  </data>
+  <data name="CocaCola" xml:space="preserve">
+    <value>كوكا كولا</value>
+  </data>
+  <data name="Sprite" xml:space="preserve">
+    <value>سبرايت</value>
+  </data>
+  <data name="Fanta" xml:space="preserve">
+    <value>فانتا</value>
+  </data>
+  <data name="IcedTea" xml:space="preserve">
+    <value>شاي مثلج</value>
+  </data>
+  <data name="Coffee" xml:space="preserve">
+    <value>قهوة</value>
+  </data>
+  <data name="MineralWater" xml:space="preserve">
+    <value>ماء معدني</value>
+  </data>
+</root>
